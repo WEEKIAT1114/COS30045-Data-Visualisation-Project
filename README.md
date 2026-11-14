@@ -49,9 +49,7 @@ view offers more space. No chart categories are removed by pagination.
 
 ## Understand the code
 
-The code uses multiple lines and two-space indentation. The supplied Prettier
-settings maintain that style; the original CSV and third-party library are
-excluded from formatting.
+The code uses multiple lines and two-space indentation.
 
 | File | Purpose |
 | --- | --- |
@@ -64,19 +62,13 @@ excluded from formatting.
 | `js/ui.js` | Header, chart frames, SVG interaction and tooltips |
 | `js/glossary.js` | Short source definitions |
 | `data/road_crash_master.csv` | Byte-identical updated KNIME export |
-| `tests/data.test.mjs` | Data and filtering regression checks |
 
 Read a chart function in this order: prepare values, define scales, add axes,
 join data to SVG marks, add keyboard/pointer interaction, return table rows.
 
-## Check the data and implementation
+## Source and project notes
 
-```powershell
-node --test tests/*.test.mjs
-```
-
-See [data notes](docs/DATA-NOTES.md), [design notes](docs/DESIGN-NOTES.md) and the
-[GenAI acknowledgement](docs/AI-ACKNOWLEDGEMENT.md).
+See the [GenAI acknowledgement](docs/AI-ACKNOWLEDGEMENT.md).
 
 The current nine charts need no additional export. Fully filterable state or
 First Nations charts need joint detail that is absent from their annual summary

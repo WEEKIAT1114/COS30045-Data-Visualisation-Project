@@ -5,7 +5,6 @@
   "type": "module",
   "description": "Fixed-screen D3 road crash hospitalisation dashboard.",
   "scripts": {
-    "start": "node server.mjs",
-    "test": "node --test tests/*.test.mjs"
+    "start": "node server.mjs"
   }
 }
